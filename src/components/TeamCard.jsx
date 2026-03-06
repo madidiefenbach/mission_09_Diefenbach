@@ -1,3 +1,7 @@
+/**
+ * TeamCard component: one card per school.
+ * Displays school name, mascot, and location (city, state) from props.
+ */
 function TeamCard({ school, mascot, city, state }) {
   return (
     <article className="team-card">
